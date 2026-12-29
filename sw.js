@@ -1,9 +1,9 @@
-const CACHE='agen-v32';
+const CACHE='agen-v36';
 const SHELL=[
   './',
   './index.html',
-  './style.css?v=32',
-  './app.js?v=32',
+  './style.css?v=36',
+  './app.js?v=36',
   './fonts/BodoniModa_400Regular.woff2',
   './fonts/BodoniModa_400Regular_Italic.woff2',
   './fonts/BodoniModa_700Bold.woff2',
